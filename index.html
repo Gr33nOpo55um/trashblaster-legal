@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Trash Blaster '86: Impressum &amp; Datenschutz / Legal notice &amp; privacy</title>
+<!--
+  Legal notice (Impressum, Art. 3 para. 1 lit. s Swiss UWG) and privacy policy (Swiss DSG, and the GDPR for players in
+  the EU) for the game, in German (Swiss spelling) and English.
+  Shipped inside the app (Preferences → Privacy & legal notice) and also meant to be hosted on the web: the store listings
+  need its URL (see docs/legal.md). Fill in every TODO-LEGAL before release: `npm run release-check` finds them.
+-->
+<style>
+  :root { --pink: #ff2a6d; --cyan: #05d9e8; --yellow: #ffe600; }
+  html { background: #0d0221; color: #eee; }
+  body { margin: 0 auto; max-width: 760px; line-height: 1.55; font: 16px/1.55 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    padding: calc(env(safe-area-inset-top, 0px) + 16px) calc(env(safe-area-inset-right, 0px) + 18px)
+      calc(env(safe-area-inset-bottom, 0px) + 40px) calc(env(safe-area-inset-left, 0px) + 18px); }
+  h1 { color: var(--pink); font-size: 1.5em; margin: .6em 0 .2em; }
+  h2 { color: var(--yellow); font-size: 1.2em; margin: 1.6em 0 .4em; }
+  h3 { color: var(--cyan); font-size: 1em; margin: 1.2em 0 .3em; }
+  a { color: var(--cyan); }
+  nav { display: flex; flex-wrap: wrap; gap: 8px 18px; padding: 10px 0; border-bottom: 1px solid #3a2060; }
+  nav a.back { font-weight: bold; color: var(--pink); }
+  address { font-style: normal; }
+  mark.todo { background: #ffe600; color: #000; padding: 0 .2em; }
+  section + section { border-top: 1px solid #3a2060; margin-top: 2.5em; }
+  .small { font-size: .85em; color: #b9a8e8; }
+  [hidden] { display: none; }
+</style>
+</head>
+<body>
+<nav>
+  <a class="back" href="index.html" hidden>◀ Zurück zum Spiel / Back to the game</a>
+  <a href="#datenschutz">Datenschutz</a>
+</nav>
+
+
+<h3>Lizenzen</h3>
+<p>Schriftart „Press Start 2P“ © 2012 The Press Start 2P Project Authors, lizenziert unter der
+  <a href="fonts/OFL.txt">SIL Open Font License 1.1</a>. Musik, Soundeffekte und alle Grafiken werden vom Spiel selbst erzeugt.</p>
+
+<h1 id="datenschutz">Datenschutzerklärung</h1>
+<p class="small">Stand: <span id="de-date">4.11.2026</span></p>
+
+<h2>Kurz gesagt</h2>
+<p>Trash Blaster '86 erhebt keine personenbezogenen Daten. Es gibt kein Konto, keine Werbung, keine Analyse- oder
+  Tracking-Dienste und keine eigenen Server. Das Spiel funktioniert vollständig offline. Spielstand und Einstellungen
+  bleiben auf deinem Gerät. Einzige Ausnahme: Bist du auf Android bei Google Play Games angemeldet, meldet das Spiel
+  deine Erfolge an Google Play Games (siehe <a href="#play-games-de">Erfolge und Google Play Games</a>).</p>
+
+<h2>Verantwortlicher</h2>
+<p>Verantwortlich ist Unaga. Kontakt:
+  <span id="de-email"><a href="mailto:support@unaga.ch">support@unaga.ch</a></span></p>
+<p>Diese Erklärung richtet sich nach dem Schweizer Bundesgesetz über den Datenschutz (DSG). Für Spielerinnen und
+  Spieler in der EU und im EWR gilt zusätzlich die Datenschutz-Grundverordnung (DSGVO), soweit sie anwendbar ist.</p>
+
+<h2>Daten auf deinem Gerät</h2>
+<p>Das Spiel speichert im lokalen Speicher des Geräts (localStorage): freigeschaltete Schwierigkeitsstufen, die beste
+  erreichte Welle, Einstellungen (Lautstärke, Sprache, Song, Bildschirmwackeln, Schadenszahlen, Roboterstimme), welche
+  Tipps schon gezeigt wurden, die laufende Runde (damit du sie nach dem Schliessen der App fortsetzen kannst), ob
+  das Vollspiel freigeschaltet ist, freigeschaltete Erfolge und die Zähler dafür (z. B. wie viele Gegner du insgesamt
+  besiegt hast). Diese Daten verlassen das Gerät nicht (ausser Erfolge an Google Play Games, siehe unten) und werden nicht an uns übertragen. Die
+  Speicherung ist für die Funktion des Spiels unbedingt erforderlich. Du kannst sie
+  jederzeit löschen, indem du die App-Daten löschst oder die App deinstallierst.</p>
+
+<h2>Roboterstimme</h2>
+<p>Die optionale Roboterstimme (Einstellung „☺ Stimme“) nutzt die Sprachausgabe deines Geräts. Das Spiel wählt nur
+  Stimmen, die auf dem Gerät selbst laufen. Gesprochen werden nur feste Spieltexte wie „Welle 5“, keine Daten über
+  dich.</p>
+
+<h2 id="play-games-de">Erfolge und Google Play Games</h2>
+<p>Das Spiel hat Erfolge (z. B. „Welle 5 erreicht“). Sie werden auf deinem Gerät gespeichert, siehe oben. Auf Android
+  werden sie zusätzlich an Google Play Games gemeldet, aber nur, wenn du dort angemeldet bist (Google meldet dich
+  automatisch an, wenn du Google Play Games auf dem Gerät nutzt; sonst nur, wenn du im Spiel unter „Erfolge“ auf
+  „Bei Google Play Games anmelden“ tippst). Gemeldet werden nur, welche Erfolge du freigeschaltet hast, und bei
+  Erfolgen mit Fortschritt der Stand (z. B. besiegte Gegner). Google verknüpft das mit deinem Google-Play-Games-Profil
+  und zeigt es dort an; je nach deinen Einstellungen in Google Play Games können andere Spieler dein Profil und deine
+  Erfolge sehen. Wir erhalten diese Daten nicht; in der Play Console sehen wir nur zusammengefasste Zahlen (z. B. wie
+  viele Spieler einen Erfolg haben). Verantwortlich für die Verarbeitung durch Google Play Games ist Google; es gelten
+  <a href="https://policies.google.com/privacy">Googles Datenschutzerklärung</a> und die Einstellungen deines
+  Google-Kontos. Google kann Daten ausserhalb der Schweiz und der EU verarbeiten, z. B. in den USA. Wenn du das nicht
+  möchtest, melde dich in der Google-Play-Games-App ab: die Erfolge bleiben dann nur auf deinem Gerät. In der EU ist
+  die Grundlage Art. 6 Abs. 1 lit. b DSGVO (eine Spielfunktion, die du nutzt). Auf dem iPhone und im Browser gibt es
+  keine Verbindung zu Google Play Games.</p>
+
+<h2>Diese Webseite</h2>
+<p>Im Spiel wird diese Seite direkt vom Gerät angezeigt, ohne Verbindung ins Internet. Im Web stellt sie GitHub Pages
+  bereit (GitHub, Inc., USA). Beim Aufruf verarbeitet GitHub technisch nötige Daten wie deine IP-Adresse, um die Seite
+  auszuliefern und vor Missbrauch zu schützen; wir erhalten diese Daten nicht. GitHub ist unter dem Swiss-U.S. und dem
+  EU-U.S. Data Privacy Framework zertifiziert. Es gilt die
+  <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung
+  von GitHub</a>. Die Seite setzt keine Cookies und lädt nichts von anderen Servern.</p>
+
+<h2>Käufe im Spiel</h2>
+<p>Das Vollspiel kann einmalig über Google Play bzw. den Apple App Store gekauft werden. Bezahlung und Abwicklung
+  übernimmt allein der jeweilige Store; wir erhalten keine Zahlungsdaten, keinen Namen und keine E-Mail-Adresse. Das
+  Spiel fragt beim Store auf dem Gerät nur ab, ob das Vollspiel gekauft wurde. Für die Datenverarbeitung beim Kauf ist
+  der Store-Betreiber verantwortlich; es gelten seine Datenschutzhinweise:
+  <a href="https://policies.google.com/privacy">Google</a>,
+  <a href="https://www.apple.com/legal/privacy/">Apple</a>.
+  Vom Store erhalten wir lediglich anonyme, zusammengefasste Verkaufs- und Absturzstatistiken.</p>
+
+
+<nav><a class="back" href="index.html" hidden>◀ Zurück zum Spiel / Back to the game</a></nav>
+<script>
+  // The provider's details are filled in once, in the German version (it's authoritative): the English one shows
+  // the same entries. A line whose German entry was deleted (no phone, no server abroad) disappears in English too.
+  for (const el of document.querySelectorAll('[data-de]')) {
+    const from = document.getElementById(el.dataset.de);
+    el.innerHTML = from ? from.innerHTML : '';
+  }
+  for (const el of document.querySelectorAll('[data-de-line]')) el.hidden = !document.getElementById(el.dataset.deLine);
+  // Opened from the game (?app): offer the way back. On the web (the store listings' privacy URL) there's no game.
+  if (location.search.includes('app')) for (const a of document.querySelectorAll('a.back')) a.hidden = false;
+  // In the app, the game's back-button listener outlives the page change, so Android's back button would do nothing
+  // here: handle it on this page too.
+  const App = window.Capacitor && Capacitor.Plugins && Capacitor.Plugins.App;
+  if (App) App.addListener('backButton', () => { location.href = 'index.html'; });
+</script>
+</body>
+</html>
