@@ -42,13 +42,21 @@
   <a href="fonts/OFL.txt">SIL Open Font License 1.1</a>. Musik, Soundeffekte und alle Grafiken werden vom Spiel selbst erzeugt.</p>
 
 <h1 id="datenschutz">Datenschutzerklärung</h1>
-<p class="small">Stand: <span id="de-date">15.12.2026</span></p>
+<p class="small">Stand: <span id="de-date">16.12.2026</span></p>
 
 <h2>Kurz gesagt</h2>
-<p>Trash Blaster '86 erhebt keine personenbezogenen Daten. Es gibt kein Konto, keine Werbung, keine Analyse- oder
-  Tracking-Dienste und keine eigenen Server. Das Spiel funktioniert vollständig offline. Spielstand und Einstellungen
-  bleiben auf deinem Gerät. Einzige Ausnahme: Bist du auf Android bei Google Play Games angemeldet, meldet das Spiel
-  deine Erfolge an Google Play Games (siehe <a href="#play-games-de">Erfolge und Google Play Games</a>).</p>
+<p>Trash Blaster '86 hat kein Konto, keine Werbung und keine Analyse- oder Tracking-Dienste. Allein spielst du in der App
+  vollständig offline, und Spielstand und Einstellungen bleiben auf deinem Gerät. Daten verlassen dein Gerät nur in
+  diesen Fällen:</p>
+<ul>
+  <li>Du spielst <b>mit Freunden</b>: Dann verbindet sich das Spiel über Cloudflare mit unserem Server in der Schweiz.
+    Dafür werden deine IP-Adresse und deine Spielzüge verarbeitet. Unser Server speichert sie nicht dauerhaft (siehe
+    <a href="#mehrspieler">Mit Freunden spielen</a> und <a href="#cloudflare">Cloudflare</a>).</li>
+  <li>Du spielst <b>im Browser</b>: Dann lädt dein Browser das Spiel auf demselben Weg (siehe
+    <a href="#web">Das Spiel im Browser und diese Seite</a>).</li>
+  <li>Du bist auf Android bei <b>Google Play Games</b> angemeldet: Dann meldet das Spiel deine Erfolge dorthin (siehe
+    <a href="#play-games-de">Erfolge und Google Play Games</a>).</li>
+</ul>
 
 <h2>Verantwortlicher</h2>
 <p>Verantwortlich ist Unaga. Kontakt:
@@ -61,9 +69,49 @@
   erreichte Welle, Einstellungen (Lautstärke, Sprache, Song, Bildschirmwackeln, Schadenszahlen, Roboterstimme), welche
   Tipps schon gezeigt wurden, die laufende Runde (damit du sie nach dem Schliessen der App fortsetzen kannst), ob
   das Vollspiel freigeschaltet ist, freigeschaltete Erfolge und die Zähler dafür (z. B. wie viele Gegner du insgesamt
-  besiegt hast). Diese Daten verlassen das Gerät nicht (ausser Erfolge an Google Play Games, siehe unten) und werden nicht an uns übertragen. Die
+  besiegt hast) und die Figur, mit der du zuletzt mit Freunden gespielt hast. Diese Daten bleiben auf dem Gerät, ausser
+  in den oben genannten Fällen: Erfolge gehen an Google Play Games, und deine Figur und deine höchste freigeschaltete
+  Schwierigkeitsstufe an unseren Server, wenn du mit Freunden spielst. Solange du in einem Raum bist, merkt sich das
+  Spiel ausserdem den Raum-Code und einen zufälligen Schlüssel für deinen Platz (sessionStorage), damit du nach einem
+  Verbindungsabbruch zurückkommst. Die
   Speicherung ist für die Funktion des Spiels unbedingt erforderlich. Du kannst sie
   jederzeit löschen, indem du die App-Daten löschst oder die App deinstallierst.</p>
+
+<h2 id="mehrspieler">Mit Freunden spielen</h2>
+<p>Wenn du auf „Mit Freunden“ tippst und einen Raum erstellst oder ihm beitrittst, verbindet sich das Spiel verschlüsselt
+  mit unserem Server (trash.unaga.ch). Vorher gibt es keine Verbindung. Wir betreiben ihn selbst in der Schweiz. Die Verbindung
+  läuft über <a href="#cloudflare">Cloudflare</a>.</p>
+<p><b>Was der Server verarbeitet:</b></p>
+<ul>
+  <li>deine IP-Adresse, um die Verbindung herzustellen und um Missbrauch zu begrenzen (z. B. zu viele Verbindungen oder
+    Versuche, Raum-Codes zu erraten);</li>
+  <li>den Raum-Code und den zufälligen Schlüssel für deinen Platz;</li>
+  <li>deine gewählte Figur, deine höchste freigeschaltete Schwierigkeitsstufe und deine Spielzüge (Bewegungen, Einkäufe,
+    Ergebnisse der Runde).</li>
+</ul>
+<p><b>Wie lange:</b> nur im Arbeitsspeicher, solange du verbunden bist oder der Raum besteht; die Zähler gegen Missbrauch
+  noch etwa eine Minute länger. Danach ist auf unserem Server alles gelöscht. Wir schreiben keine IP-Adressen, Codes oder Spielzüge in
+  Dateien oder Protokolle und werten nichts aus.</p>
+<p><b>Was andere sehen:</b> Deine Mitspieler sehen deine Figur, was du im Spiel tust und ob du verbunden bist. Es gibt
+  keine Namen und keinen Chat, und deine IP-Adresse sehen sie nicht. Wer den Raum-Code kennt, kann beitreten, solange
+  ein Platz frei ist. Gib ihn darum nur Leuten, mit denen du spielen willst. Teilst du den Link über eine andere App
+  (z. B. einen Messenger), gilt für diese App deren eigene Datenschutzerklärung.</p>
+<p><b>Grundlage:</b> Ohne diese Daten geht das Spielen mit Freunden technisch nicht. Ausser an
+  Cloudflare für die Übertragung geben wir sie nicht weiter. In der EU
+  ist die Grundlage Art. 6 Abs. 1 lit. b DSGVO (eine Spielfunktion, die du nutzt) und für den Schutz vor Missbrauch
+  Art. 6 Abs. 1 lit. f DSGVO (unser Interesse an einem funktionierenden Server). Möchtest du das nicht, spiel allein:
+  Dafür braucht es keine Verbindung.</p>
+
+<h2 id="cloudflare">Cloudflare</h2>
+<p>Der ganze Verkehr mit trash.unaga.ch läuft über Cloudflare (Cloudflare, Inc., USA). Cloudflare schützt unseren Server vor
+  Angriffen und leitet die Daten an ihn weiter. Dabei verarbeitet Cloudflare in unserem Auftrag deine IP-Adresse,
+  technische Angaben zu Browser oder Gerät und die übertragenen Daten. Klappt eine Verbindung nicht, kann dein Browser
+  Cloudflare einen technischen Fehlerbericht senden. Cloudflare kann Daten ausserhalb der Schweiz und der EU verarbeiten,
+  auch in den USA. Grundlage dafür sind das Swiss-U.S. und das EU-U.S. Data Privacy Framework und, falls diese wegfallen,
+  Standardvertragsklauseln, beides gemäss dem
+  <a href="https://www.cloudflare.com/cloudflare-customer-dpa/">Vertrag zur Datenverarbeitung von Cloudflare</a>. Mehr in der
+  <a href="https://www.cloudflare.com/privacypolicy/">Datenschutzerklärung von Cloudflare</a>. In der EU ist die Grundlage
+  Art. 6 Abs. 1 lit. f DSGVO (unser Interesse an einem sicheren Server).</p>
 
 <h2>Roboterstimme</h2>
 <p>Die optionale Roboterstimme (Einstellung „☺ Stimme“) nutzt die Sprachausgabe deines Geräts. Das Spiel wählt nur
@@ -85,13 +133,24 @@
   die Grundlage Art. 6 Abs. 1 lit. b DSGVO (eine Spielfunktion, die du nutzt). Auf dem iPhone und im Browser gibt es
   keine Verbindung zu Google Play Games.</p>
 
-<h2>Diese Webseite</h2>
-<p>Im Spiel wird diese Seite direkt vom Gerät angezeigt, ohne Verbindung ins Internet. Im Web stellt sie GitHub Pages
-  bereit (GitHub, Inc., USA). Beim Aufruf verarbeitet GitHub technisch nötige Daten wie deine IP-Adresse, um die Seite
+<h2 id="web">Das Spiel im Browser und diese Seite</h2>
+<p>Im Browser kannst du das Spiel unter trash.unaga.ch spielen. Dein Browser lädt es über
+  <a href="#cloudflare">Cloudflare</a> von unserem Server in der Schweiz.
+  Der Server verarbeitet dabei technisch nötige Daten wie deine IP-Adresse, um die Dateien auszuliefern und vor Missbrauch
+  zu schützen, und speichert sie nicht. In der EU ist die Grundlage Art. 6 Abs. 1 lit. f DSGVO. Der Browser behält eine
+  Kopie des Spiels, damit es auch offline läuft; du löschst sie mit den Websitedaten.</p>
+<p>In der App wird diese Datenschutzerklärung direkt vom Gerät angezeigt, ohne Verbindung ins Internet. Im Web gibt es sie auf
+  trash.unaga.ch und auf GitHub Pages (GitHub, Inc., USA), wohin die App-Stores verlinken. Dort gilt: Beim Aufruf verarbeitet GitHub technisch nötige Daten wie deine IP-Adresse, um die Seite
   auszuliefern und vor Missbrauch zu schützen; wir erhalten diese Daten nicht. GitHub ist unter dem Swiss-U.S. und dem
   EU-U.S. Data Privacy Framework zertifiziert. Es gilt die
   <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung
-  von GitHub</a>. Die Seite setzt keine Cookies und lädt nichts von anderen Servern.</p>
+  von GitHub</a>. Weder das Spiel noch diese Seite setzen Cookies.</p>
+
+<h2>Deine Rechte</h2>
+<p>Du kannst von uns Auskunft, Berichtigung und Löschung deiner Daten verlangen und der Verarbeitung widersprechen. Schreib
+  dafür an <span data-de="de-email"></span>. Weil unser Server nichts dauerhaft speichert und keine Namen kennen, können wir dir
+  meistens nur bestätigen, dass bei uns nichts mehr da ist. Du kannst dich auch beim Eidgenössischen Datenschutz- und
+  Öffentlichkeitsbeauftragten (EDÖB) beschweren, in der EU bei deiner Datenschutzbehörde.</p>
 
 <h2>Kostenlos, ohne Käufe</h2>
 <p>Das Spiel ist kostenlos. Es gibt darin keine Käufe und keine Werbung. Für den Download ist der Store-Betreiber
